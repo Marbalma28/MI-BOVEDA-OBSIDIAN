@@ -1,0 +1,222 @@
+{
+  "main": {
+    "id": "34fb496ffb71ca73",
+    "type": "split",
+    "children": [
+      {
+        "id": "57ae234d1a0e3f05",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c51966e956676cc8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "ANALISIS/04- INTEGRALES/00 GUIA DE NOTAS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00 GUIA DE NOTAS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "effef4a4dbdbfa25",
+    "type": "split",
+    "children": [
+      {
+        "id": "3edbd538dd3d5e28",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c8c6143ab97c7b5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "cb978cb58050da1f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "ad2aee7e304a9e31",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "59774665ddb92630",
+    "type": "split",
+    "children": [
+      {
+        "id": "2da84580b0d6b951",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70183fdd979adc6c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "ANALISIS/03-TAYLOR Y SERIES/POLINOMIO DE TAYLOR.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de POLINOMIO DE TAYLOR"
+            }
+          },
+          {
+            "id": "80738de07bbf9f25",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2026-04-15.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de 2026-04-15"
+            }
+          },
+          {
+            "id": "4718a003756add36",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "a09478863bd80b1f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "7906277cb77b8d05",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2026-04-15.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de 2026-04-15"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "c51966e956676cc8",
+  "lastOpenFiles": [
+    "FISICA/07 - Principio de Arquímedes y Flotación.md",
+    "Nueva carpeta",
+    "FISICA/06 - Presión Atmosférica - Presión Absoluta y Manométrica.md",
+    "FISICA/05 - Principio Fundamental de la Hidrostática (PFH).md",
+    "FISICA/04 - Unidades de Presión.md",
+    "FISICA/03 - Principio de Pascal.md",
+    "FISICA/02 - Fuerza y Presión.md",
+    "FISICA/01 - Densidad y Peso Específico.md",
+    "FISICA/00 - Hidrostática (Índice).md",
+    "FISICA/Sin título.md",
+    "FISICA/DINAMICA.md",
+    "ANALISIS/04- INTEGRALES/08 ERRORES FRECUENTES.md",
+    "ANALISIS/04- INTEGRALES/07 EJERCICIOS DE PARCIAL.md",
+    "ANALISIS/04- INTEGRALES/06 TFC.md",
+    "ANALISIS/04- INTEGRALES/05 POR PARTES.md",
+    "ANALISIS/04- INTEGRALES/04 SUSTITUCION.md",
+    "ANALISIS/04- INTEGRALES/03 TABLA DE PRIMITIVAS.md",
+    "ANALISIS/04- INTEGRALES/02 REGLA DE BARROW.md",
+    "ANALISIS/04- INTEGRALES/00 GUIA DE NOTAS.md",
+    "ANALISIS/04- INTEGRALES/01 PROPIEDADES DE INTEGRAL DEFINIDA.md",
+    "03_Tabla_d[[03 TABLA DE PRIMITIVAS.md",
+    "Resto de Lagrange.md",
+    "03_Tabla_de_Primitivas.md",
+    "ANALISIS/03-TAYLOR Y SERIES/SERIE DE MACLAURIN MD.md",
+    "ANALISIS/04- INTEGRALES/INTEGRALES.md",
+    "ANALISIS/03-TAYLOR Y SERIES/RESTO DE LAGRANGE ARCHIVO MD.md",
+    "FISICA",
+    "ANALISIS/04- INTEGRALES",
+    "ANALISIS/03-TAYLOR Y SERIES",
+    "Sin título.canvas",
+    "ANALISIS",
+    "Sin nombre 1",
+    "Sin título.base"
+  ]
+}
